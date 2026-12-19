@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Hind Vadodara", Arial, sans-serif;
+  color: #331b3b;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
